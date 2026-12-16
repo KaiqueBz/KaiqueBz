@@ -1,34 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="912" height="284" viewBox="0 0 912 284" role="img" aria-labelledby="title desc">
-<title id="title">Kaique Biazon — Dev em formação, Java back-end e Redes</title>
-<desc id="desc">Paisagem noturna original, em azul escuro, com lua, montanhas e trilhos no horizonte.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="254" viewBox="0 0 920 254" role="img" aria-labelledby="t">
+<title id="t">Kaique Biazon — Dev em formação · Java back-end · Redes</title>
 <defs>
- <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#101326"/><stop offset=".67" stop-color="#262744"/><stop offset="1" stop-color="#39384d"/></linearGradient>
- <linearGradient id="left" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop stop-color="#0b1120" stop-opacity=".67"/><stop offset="1" stop-color="#13182b" stop-opacity="0"/></linearGradient>
- <radialGradient id="halo"><stop stop-color="#b3bdf6" stop-opacity=".52"/><stop offset="1" stop-color="#b3bdf6" stop-opacity="0"/></radialGradient>
- <clipPath id="frame"><rect x="1" y="1" width="910" height="282" rx="15"/></clipPath>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#080a10"/><stop offset=".62" stop-color="#141923"/><stop offset="1" stop-color="#30313b"/></linearGradient>
+ <linearGradient id="veil"><stop stop-color="#090b10" stop-opacity=".96"/><stop offset=".57" stop-color="#0c1018" stop-opacity=".5"/><stop offset="1" stop-color="#0c1018" stop-opacity="0"/></linearGradient>
+ <radialGradient id="lamp"><stop stop-color="#be6c61" stop-opacity=".58"/><stop offset="1" stop-color="#be6c61" stop-opacity="0"/></radialGradient>
+ <pattern id="rain" width="26" height="27" patternUnits="userSpaceOnUse"><path d="m4 19 6-10m10 19 3-6" stroke="#aab0bf" stroke-opacity=".13"/></pattern>
+ <clipPath id="frame"><rect x="1" y="1" width="918" height="252" rx="12"/></clipPath>
 </defs>
 <g clip-path="url(#frame)">
- <rect width="912" height="284" fill="url(#sky)"/>
- <circle cx="727" cy="118" r="113" fill="url(#halo)"/>
- <circle cx="727" cy="118" r="43" fill="#c6c6d9"/>
- <path d="M690 123q34-10 78-6m-65 22q27-8 57-7" stroke="#9c9fbe" opacity=".32" fill="none" stroke-width="2"/>
- <g opacity=".31" fill="none" stroke="#7e86ae"><path d="M567 70q105 0 171-17 50-12 113-4"/><path d="M603 150q99-12 160-3t129-3"/></g>
- <g fill="#dce3ff" opacity=".65"><circle cx="648" cy="64" r="1.3"/><circle cx="596" cy="37" r="1.5"/><circle cx="834" cy="65" r="1.2"/><circle cx="785" cy="38" r="1.1"/><circle cx="882" cy="38" r="1.1"/><circle cx="899" cy="100" r="1.1"/><circle cx="538" cy="84" r="1"/></g>
- <path d="M0 182 52 155 96 164 151 134 215 157 269 129 334 158 382 136 452 155 516 129 575 152 625 138 680 168 736 151 789 166 849 148 912 176V284H0Z" fill="#383952"/>
- <path d="M0 209q128-21 224-59l89 25 122-32 96 42 65-12 104 25 112-31 100 45v72H0Z" fill="#272e48"/>
- <path d="M0 222q157-36 328-25 166 10 274 35 140 24 310-57v109H0Z" fill="#1b263e"/>
- <path d="M0 263q147-31 302-28 130 3 234 28 195 45 376-41v62H0Z" fill="#111a2c"/>
- <g fill="#171f36"><path d="M583 216v-12h14v-12h16v10h11v14zm56 10v-25h15v-11h13v7h15v29zm64-4v-13h11v-8h11v5h13v16zm65-16v-14h11v-8h19v9h8v13z"/></g>
- <g fill="#e5b68a" opacity=".75"><path d="M606 204h3v3h-3zm48-2h3v3h-3zm13 2h3v3h-3zm7 6h3v3h-3zm41 1h3v3h-3zm13 0h3v3h-3zm51-16h3v3h-3zm13 0h3v3h-3z"/></g>
- <path d="M475 284q106-39 231-42 94-2 206 9m-399 33q99-29 194-34 99-4 205 10" fill="none" stroke="#a28cab" stroke-width="2" opacity=".65"/>
- <g stroke="#5883a5" stroke-width="1.6" opacity=".42"><path d="M799 233v-56m0 17h-17m75 34v-55m0 15h-18m-58 4q31 9 59-4"/></g>
- <rect width="681" height="284" fill="url(#left)"/>
- <g font-family="sans-serif">
-  <text x="43" y="80" fill="#e6ac99" font-weight="700" font-size="15" letter-spacing="3.8">@KAIQUEBZ</text>
-  <text x="39" y="154" fill="#f7f6ff" font-weight="700" font-size="61" letter-spacing="-2">Kaique Biazon</text>
-  <text x="44" y="195" fill="#d9dbea" font-size="22">Dev em formação · Java back-end · Redes</text>
-  <path d="M44 220h162" stroke="#cd9a9f" stroke-opacity=".7" stroke-width="2"/>
- </g>
+ <rect width="920" height="254" fill="url(#sky)"/>
+ <path d="M0 193l125-41 101 4 80-25 66 26 106-37 91 43 63-16 80 26 75-27 133 28v80H0Z" fill="#202733"/>
+ <path d="M482 177v-36h26v15h18v-20h28v-14h35v36h10v-63h46v46h12v-14h29v-21h23v8h14v47h16v-25h28v-25h41v12h29v-19h14v56h15v-49h30v38h24v93H482Z" fill="#171e29"/>
+ <path d="M573 174v-37h17v19h13v-22h24v6h11v35h32v-26h30v39h28v-43h31v28h24v-30h46v54h27v-41h31v-17h33v115H573Z" fill="#10161f"/>
+ <g fill="#9b8385"><path d="M608 144h3v5h-3zm13 0h3v5h-3zm56 11h4v4h-4zm15 10h4v4h-4zm45-16h3v5h-3zm10 0h3v5h-3zm51 6h4v4h-4zm17 10h4v4h-4zm82 4h4v5h-4z" opacity=".66"/></g>
+ <path d="M0 238q265-33 480-22h139l86-20 215 12v46H0Z" fill="#0f151f"/>
+ <path d="M436 253q126-43 264-47 90-3 220 8m-421 39q112-35 214-39 81-5 207 6" fill="none" stroke="#888292" stroke-width="1.8" opacity=".67"/>
+ <path d="M398 240q176-27 248-27m60 10q111-3 214 6" fill="none" stroke="#a55e58" stroke-width="2" opacity=".54"/>
+ <path d="M648 201v-81h24m-19 0q79 26 149 4l118-24m-118 93v-76h23" fill="none" stroke="#080c13" stroke-width="2.2"/>
+ <circle cx="828" cy="123" r="40" fill="url(#lamp)"/><circle cx="828" cy="123" r="3.7" fill="#e38c78"/><path d="M826 195l7 33m-18 4 19 11" stroke="#a65f56" stroke-width="1.3" opacity=".53"/>
+ <rect x="400" width="520" height="254" fill="url(#rain)" opacity=".53"/>
+ <rect width="730" height="254" fill="url(#veil)"/>
+ <g font-family="sans-serif"><text x="48" y="76" fill="#b99391" font-size="14" font-weight="700" letter-spacing="4">@KAIQUEBZ</text><text x="44" y="144" fill="#f2f1f7" font-size="58" font-weight="700" letter-spacing="-2">Kaique Biazon</text><text x="48" y="184" font-size="21" fill="#b9bfce">Dev em formação · Java back-end · Redes</text><path d="M48 209h146" stroke="#a86765" stroke-width="2"/></g>
 </g>
-<rect x="1" y="1" width="910" height="282" rx="15" fill="none" stroke="#53516c" stroke-width="2"/>
+<rect x="1" y="1" width="918" height="252" rx="12" fill="none" stroke="#363945" stroke-width="2"/>
 </svg>

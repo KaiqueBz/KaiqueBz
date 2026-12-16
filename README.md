@@ -1,14 +1,33 @@
-# Kaique Biazon
+<h1 align="center">KAIQUE BIAZON</h1>
+<p align="center"><strong>Software Engineering Student</strong><br>Java Back-end · Git · Redes</p>
 
-**Estudante de Engenharia de Software na São Judas Tadeu · Busco estágio em desenvolvimento, com foco em Java back-end.**  
-Formatura prevista para dezembro de 2027.
+## `> whoami`
 
-Trabalho como assistente fiscal e acompanho a rotina de cerca de 70 empresas. Nas apurações, cruzo documentos, cadastros e lançamentos para descobrir de onde veio uma diferença e orientar o cliente. Hoje estudo Java e levo esse mesmo cuidado para o código: entender a regra, tratar as exceções e conferir se o resultado faz sentido.
+```text
+faculdade : Engenharia de Software — São Judas
+formatura : dezembro/2027
+foco      : Java back-end
+próximo   : primeiro estágio em tecnologia
+```
 
-## Projetos em destaque
+No fiscal, quando uma nota não bate com o lançamento, eu vou atrás da diferença antes de orientar a correção. Faço isso na rotina de cerca de 70 empresas. No código, a curiosidade é parecida: se o resultado saiu diferente do esperado, quero entender o caminho que levou até ele.
 
-- [Simulador bancário em Java](https://github.com/KaiqueBz/Dio-ContaBancaria): exercício de console em que o pagamento de boletos reutiliza a regra de saque para conferir saldo e limite.
-- [Cadastro de usuários em Java](https://github.com/KaiqueBz/EXERCICIO-API): exercício de console que separa entrada, regras e armazenamento em memória. O serviço rejeita IDs duplicados.
-- [Rede empresarial no Cisco Packet Tracer](https://github.com/KaiqueBz/rede-empresarial-packet-tracer): projeto acadêmico em equipe, com uma matriz e três filiais, VLANs, DHCP, DNS e roteamento estático.
+## `> projects`
 
-[LinkedIn](https://www.linkedin.com/in/kaique-biazon-35720b304/)
+| Projeto | O que vale abrir |
+| --- | --- |
+| ☕ [Simulador bancário em Java](https://github.com/KaiqueBz/Dio-ContaBancaria) | O pagamento de boletos reaproveita a regra de saque para conferir saldo e limite. |
+| 🧩 [Cadastro de usuários em Java](https://github.com/KaiqueBz/EXERCICIO-API) | Um exercício de console com regras separadas do armazenamento em memória. O serviço recusa IDs duplicados. |
+| 🌐 [Rede empresarial no Packet Tracer](https://github.com/KaiqueBz/rede-empresarial-packet-tracer) | Projeto em equipe: matriz, três filiais e um `tracert` para entender por onde o tráfego passa. O arquivo `.pkt` está no repositório. |
+
+## `> philosophy`
+
+```text
+LEARN → BUILD → BREAK
+             ↓
+         UNDERSTAND
+             ↓
+          IMPROVE
+```
+
+**Still learning. Still building.** · [LinkedIn](https://www.linkedin.com/in/kaique-biazon-35720b304/)

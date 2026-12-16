@@ -9,25 +9,37 @@
 
 ## Entre um commit e outro
 
-Faço projetos pra entender como as coisas funcionam por baixo. Ultimamente, isso tem me levado mais pra Java, back-end e redes.
+Aqui ficam os projetos que faço pra entender como as coisas funcionam por baixo. Gosto de pegar um problema pequeno, fazer ele rodar e depois mudar uma regra pra ver o que quebra. Hoje meu foco é **Java back-end**. Também gosto de redes, principalmente de acompanhar o caminho de um pacote e descobrir onde ele parou.
 
-### No lab agora
+> Se eu não sei por que rodou, ainda não terminei.
 
-![Java](https://img.shields.io/badge/Java-392B3B?style=flat-square&logo=openjdk&logoColor=F7C9B6)
-![Git](https://img.shields.io/badge/Git-282C47?style=flat-square&logo=git&logoColor=E2B2A7)
-![Maven e Gradle](https://img.shields.io/badge/Maven%20e%20Gradle-332C42?style=flat-square&logo=gradle&logoColor=DEC8F4)
-![Packet Tracer](https://img.shields.io/badge/Packet%20Tracer-24373F?style=flat-square&logo=cisco&logoColor=BBDDDC)
+### O que ando explorando
 
-<table>
-  <tr><th align="left">Meu GitHub</th><th align="left">Fixados</th></tr>
-  <tr>
-    <td valign="top"><strong>22 repositórios públicos</strong><br><sub>Contagem em dez/2026</sub><br><br>
-      <a href="https://github.com/KaiqueBz?tab=repositories">Ver repositórios ↗</a>
-    </td>
-    <td valign="top">
-      <a href="https://github.com/KaiqueBz/Dio-ContaBancaria">Simulador bancário em Java</a><br>
-      <a href="https://github.com/KaiqueBz/EXERCICIO-API">Cadastro de usuários em Java</a><br>
-      <a href="https://github.com/KaiqueBz/rede-empresarial-packet-tracer">Rede empresarial no Packet Tracer</a>
-    </td>
-  </tr>
-</table>
+- **Java:** orientação a objetos, coleções e exceções. Agora estou praticando build com Maven e Gradle.
+- **Web e back-end:** já usei JavaScript, HTML, CSS, Node.js e Express em projetos de estudo. Gosto de ver como a interface, as rotas e os dados se conectam.
+- **Redes:** no [laboratório do Packet Tracer](https://github.com/KaiqueBz/rede-empresarial-packet-tracer) dá pra abrir a simulação, seguir a rota entre as unidades e comparar com o que a equipe verificou.
+
+## Linguagens e ferramentas
+
+| Linguagens e web | Back-end e ferramentas | Em estudo |
+| --- | --- | --- |
+| `Java` · `JavaScript` · `HTML` · `CSS` | `Node.js` · `Express` · `Git` · `GitHub` · `Packet Tracer` | `Maven` · `Gradle` |
+
+### Linguagens mais presentes nos repositórios
+
+| Linguagem principal | Repositórios |
+| --- | ---: |
+| Java | **9** |
+| HTML | **5** |
+| JavaScript | **3** |
+| CSS | **1** |
+
+<sub>Retrato de 15/12/2026: 18 repositórios públicos próprios com linguagem principal identificada pelo GitHub. A tabela conta repositórios, não linhas de código. Forks e repositórios sem linguagem identificada ficaram de fora.</sub>
+
+## Contribuições
+
+[![Calendário: 43 contribuições visíveis no GitHub nos últimos 12 meses, em 15/12/2026](assets/contribuicoes.svg)](https://github.com/KaiqueBz#js-contribution-activity-description)
+
+[Calendário ao vivo ↗](https://github.com/users/KaiqueBz/contributions) · [Repositórios ↗](https://github.com/KaiqueBz?tab=repositories)
+
+**Still learning. Still building.**

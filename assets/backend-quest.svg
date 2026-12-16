@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="386" viewBox="0 0 1024 386" role="img" aria-labelledby="title">
+<title id="title">Kaique Biazon, Back-end Quest. Java, Git e Redes. Missão principal: primeiro estágio em tecnologia.</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#17142c"/><stop offset="1" stop-color="#0b1328"/></linearGradient>
+  <linearGradient id="cab" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#513c89"/><stop offset="1" stop-color="#26284d"/></linearGradient>
+  <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M23 0H0v23" fill="none" stroke="#887dac" stroke-opacity=".14"/></pattern>
+  <pattern id="lines" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 4H5" stroke="#7797c4" stroke-opacity=".17"/></pattern>
+</defs>
+<rect x="1" y="1" width="1022" height="384" rx="24" fill="url(#bg)" stroke="#51486b" stroke-width="2"/>
+<path d="M2 49H1022" stroke="#51486b" stroke-width="2"/>
+<g font-family="monospace">
+  <circle cx="30" cy="25" r="5" fill="#f793ad"/><circle cx="49" cy="25" r="5" fill="#f9d683"/><circle cx="68" cy="25" r="5" fill="#8ce8bb"/>
+  <text x="92" y="30" font-size="14" fill="#cbc1e5" letter-spacing="1.2">KAIQUEBZ / SAVE FILE 01</text>
+  <circle cx="854" cy="25" r="4" fill="#aaf0aa"/><text x="869" y="30" font-size="14" fill="#b1efad" letter-spacing="1">PLAYER ONLINE</text>
+  <text x="51" y="104" font-size="17" font-weight="700" fill="#c7a8ff" letter-spacing="3">◆  BACK-END QUEST</text>
+  <text x="48" y="177" font-size="65" letter-spacing="-4" font-weight="700" fill="#f9f5ff">KAIQUE BIAZON</text>
+  <text x="52" y="215" font-size="19" fill="#c4ccea" letter-spacing="1">JAVA  /  GIT  /  REDES</text>
+  <path d="M52 248H575" stroke="#4d486b" stroke-dasharray="4 5"/>
+  <text x="52" y="283" font-size="14" font-weight="700" fill="#b1efad" letter-spacing="2">MISSÃO PRINCIPAL</text>
+  <text x="52" y="315" font-size="24" font-weight="700" fill="#eeeaff">Primeiro estágio em tecnologia</text>
+  <text x="52" y="349" font-size="14" fill="#b3aaca">ENGENHARIA DE SOFTWARE  /  SEMESTRE 06</text>
+</g>
+<rect x="633" y="62" width="336" height="286" rx="8" fill="url(#grid)"/>
+<path d="M646 126h8v-8h8v8h8v8h-8v8h-8v-8h-8z" fill="#c7a8ff" opacity=".82"/>
+<path d="M930 101h7v-7h7v7h7v7h-7v7h-7v-7h-7zM936 264h7v-7h7v7h7v7h-7v7h-7v-7h-7z" fill="#b1efad" opacity=".8"/>
+<path d="M668 257h19m-9-9v18m244-60h18m-9-9v18" stroke="#927fb8" stroke-width="2" opacity=".7"/>
+<ellipse cx="801" cy="341" rx="120" ry="11" fill="#070c19" opacity=".75"/>
+<path d="M732 77H864L885 94V224L903 263V312L885 331H722L702 312V263L717 223V94Z" fill="#111123" stroke="#090b18" stroke-width="8"/>
+<path d="M729 78H872L887 93V227L902 264V310L885 327H719L703 310V264L717 228V94Z" fill="url(#cab)" stroke="#b79bea" stroke-width="3"/>
+<path d="M733 83H862L878 97V224L887 244H718L727 223V97Z" fill="#2c2b55"/>
+<rect x="736" y="95" width="132" height="25" rx="3" fill="#be9cff"/>
+<text x="802" y="112" fill="#1b1730" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" letter-spacing="2">INSERT CODE</text>
+<rect x="734" y="132" width="138" height="99" rx="9" fill="#0a1323" stroke="#8072a7" stroke-width="3"/>
+<rect x="736" y="134" width="134" height="95" rx="7" fill="url(#lines)"/>
+<g transform="translate(768 147)" shape-rendering="crispEdges">
+  <path d="M31 0h6v6h-6zM20 8h6v9h-6zM34 13h6v7h-6z" fill="#d8befc"/>
+  <path d="M8 25h60v9H58v18H48v11H25v-6H17V46H8z" fill="#b1efad"/>
+  <path d="M13 26h40v5H13zm46 8h10v12h-10z" fill="#e5ffd9"/>
+  <path d="M23 61h28v6H23zm-9 8h46v5H14z" fill="#8068b7"/>
+</g>
+<path d="M717 245h171l12 23H706z" fill="#705ab0" stroke="#a78bd1" stroke-width="2"/>
+<rect x="745" y="237" width="9" height="18" rx="2" fill="#1b1934"/><circle cx="749" cy="237" r="9" fill="#f793ad"/>
+<circle cx="841" cy="257" r="6" fill="#b1efad"/><circle cx="862" cy="254" r="6" fill="#f9d683"/>
+<path d="M705 268H900V309L885 325H720L705 310Z" fill="#27264b"/>
+<rect x="766" y="285" width="72" height="19" rx="4" fill="#13152e" stroke="#8975be"/>
+<rect x="796" y="292" width="13" height="4" rx="2" fill="#d9bffb"/>
+<path d="M718 315H885" stroke="#7566a5" opacity=".8"/>
+</svg>
